@@ -1,0 +1,6 @@
+langgraph
+langchain-core
+openai
+qdrant-client
+python-pptx
+requests

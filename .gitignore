@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environment
+venv/
+.env/
+*.env
+
+# Mac/Linux junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local data & outputs
+*.pptx
+*.jsonl
+*.pdf
+*.csv
+
+# Secrets
+*.key
+*.pem
+config.json
+
+# Qdrant / API keys
+*.apikey

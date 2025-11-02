@@ -1,0 +1,73 @@
+{
+  "title": "Medivista.AI - Revolutionizing Predictive Healthcare",
+  "subtitle": "AI-powered diagnostics for a healthier tomorrow",
+  "theme": "healthtech",
+  "slides": [
+    {
+      "slide_number": 1,
+      "type": "title",
+      "content": {
+        "text": [
+          "Medivista.AI - Revolutionizing Predictive Healthcare",
+          "AI-powered diagnostics for a healthier tomorrow"
+        ]
+      }
+    },
+    {
+      "slide_number": 2,
+      "type": "content",
+      "title": "The Healthcare Challenge",
+      "content": {
+        "text": [
+          "Every year, millions of preventable diseases go undetected until too late.",
+          "Traditional diagnostics lack speed, personalization, and data integration."
+        ]
+      }
+    },
+    {
+      "slide_number": 3,
+      "type": "content",
+      "title": "Our AI Solution",
+      "content": {
+        "bullets": [
+          "Predictive analytics based on medical imaging and patient history",
+          "Real-time risk scoring and early disease alerts",
+          "Integration with hospital EMR systems and wearables"
+        ]
+      }
+    },
+    {
+      "slide_number": 4,
+      "type": "content",
+      "title": "Technology Stack",
+      "content": {
+        "bullets": [
+          "Deep Learning Models (CNNs for imaging, LSTMs for temporal data)",
+          "Secure Federated Data Learning",
+          "HIPAA-compliant cloud infrastructure"
+        ]
+      }
+    },
+    {
+      "slide_number": 5,
+      "type": "content",
+      "title": "Market and Growth",
+      "content": {
+        "text": [
+          "AI healthcare market projected to reach $200B by 2030.",
+          "Medivista.AI aims to partner with 500+ hospitals worldwide by 2026."
+        ]
+      }
+    },
+    {
+      "slide_number": 6,
+      "type": "closing",
+      "content": {
+        "text": [
+          "Transforming healthcare, one prediction at a time.",
+          "medivista.ai | contact@medivista.ai"
+        ]
+      }
+    }
+  ]
+}
